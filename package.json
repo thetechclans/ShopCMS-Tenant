@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --config vite.tenant.config.ts",
-    "build": "vite build --config vite.tenant.config.ts",
-    "build:dev": "vite build --config vite.tenant.config.ts --mode development",
+    "dev": "node init && vite --config vite.tenant.config.ts",
+    "build": "node init && vite build --config vite.tenant.config.ts",
+    "build:dev": "node init && vite build --config vite.tenant.config.ts --mode development",
     "lint": "eslint .",
     "preview": "vite preview --config vite.tenant.config.ts"
   },
