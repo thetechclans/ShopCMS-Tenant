@@ -66,8 +66,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-.env
-.env.*
 !.env.example
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -149,7 +147,7 @@ shopcms_db_*.dump.zst.sha256
 
 # Editor and OS junk
 .idea/
-.vscode/
 .DS_Store
 Thumbs.db
 
+config.bat
